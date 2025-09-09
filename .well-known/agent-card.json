@@ -1,0 +1,20 @@
+{
+  "agent_id": "ape-agent-v1",
+  "name": "APE Multi-Capability Agent",
+  "description": "A2A-compliant agent with QA, code execution, web browsing, image understanding, hashing, and memory capabilities",
+  "version": "1.0.0",
+  "capabilities": [
+    "llm_qa_and_math",
+    "code_execution",
+    "web_browsing",
+    "image_understanding", 
+    "hashing_operations",
+    "conversational_memory"
+  ],
+  "supported_formats": ["text", "file"],
+  "max_message_size": 10485760,
+  "communication_protocol": "json-rpc-2.0",
+  "endpoints": {
+    "message": "/"
+  }
+}
